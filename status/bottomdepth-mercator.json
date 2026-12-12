@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "product": "bottomdepth-mercator",
+ "title": "Mercator Ocean depth of the bottom values",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T15:04:13Z",
+ "updated": "2026-12-12T03:27:08Z",
+ "hour": "2026-12-12T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2026-12-12T00:00:00Z"
+ ],
+ "files": {
+  "bottomdepth-mercator.json": {
+   "bytes": 383254,
+   "sha256": "526a44786acaf04eea0be387edae5b25e77baa49170e1b4c96fbdb7858c2fc39"
+  }
+ },
+ "tiles": {
+  "tiles-bottomdepth-mercator": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}
