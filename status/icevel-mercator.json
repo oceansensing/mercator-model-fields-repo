@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "icevel-mercator",
+ "title": "Mercator Ocean sea ice velocity",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T10:08:40Z",
+ "began": "2026-12-26T10:00:05Z",
+ "updated": "2026-12-26T04:45:57Z",
+ "hour": "2026-12-26T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2026-12-26T00:00:00Z"
+ ],
+ "files": {
+  "icevel-mercator.json": {
+   "bytes": 598051,
+   "sha256": "950eb9c4c7504e2dbcafa8017dfd0686a5ff8f564b4ba9e2a140362c5203f3c0"
+  },
+  "icevel-mercator.v20261226T0000Z.json": {
+   "bytes": 596683
+  }
+ },
+ "tiles": {
+  "tiles-icevel-mercator": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

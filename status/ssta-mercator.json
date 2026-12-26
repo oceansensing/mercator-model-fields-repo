@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "ssta-mercator",
+ "title": "Mercator Ocean sea surface temperature anomaly",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T10:08:40Z",
+ "began": "2026-12-26T10:00:05Z",
+ "updated": "2026-12-26T04:45:57Z",
+ "hour": "2026-12-26T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2026-12-26T00:00:00Z"
+ ],
+ "files": {
+  "ssta-mercator.json": {
+   "bytes": 316219,
+   "sha256": "c5f25a743b09aad31ec7bf361804ced0557d7ac1fdf6d19e66dd19253380a054"
+  },
+  "ssta-mercator.v20261226T0000Z.json": {
+   "bytes": 315545
+  }
+ },
+ "tiles": {
+  "tiles-ssta-mercator": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "sit-mercator",
+ "title": "Mercator Ocean sea ice thickness",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T10:08:40Z",
+ "began": "2026-12-26T10:00:05Z",
+ "updated": "2026-12-26T04:45:57Z",
+ "hour": "2026-12-26T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2026-12-26T00:00:00Z"
+ ],
+ "files": {
+  "sit-mercator.json": {
+   "bytes": 314988,
+   "sha256": "470763d31d192dd4b828c4a01a970a4178b5c2279002b3d5a470c1b0f3728eb7"
+  },
+  "sit-mercator.v20261226T0000Z.json": {
+   "bytes": 314319
+  }
+ },
+ "tiles": {
+  "tiles-sit-mercator": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "bottoms-mercator",
+ "title": "Mercator Ocean bottom salinity",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T10:08:40Z",
+ "began": "2026-12-26T10:00:05Z",
+ "updated": "2026-12-26T04:45:57Z",
+ "hour": "2026-12-26T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2026-12-26T00:00:00Z"
+ ],
+ "files": {
+  "bottoms-mercator.json": {
+   "bytes": 388946,
+   "sha256": "73c0694acd58ebaf44dea75aec6a970afed33dbcff4390e7f293cb7d70c3a78b"
+  },
+  "bottoms-mercator.v20261226T0000Z.json": {
+   "bytes": 388257
+  }
+ },
+ "tiles": {
+  "tiles-bottoms-mercator": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}
