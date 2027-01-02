@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "temp29-mercator",
+ "title": "Mercator Ocean temperature at 29 m",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T16:05:02Z",
+ "began": "2027-01-02T16:00:58Z",
+ "updated": "2027-01-02T04:50:20Z",
+ "hour": "2027-01-02T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2027-01-02T00:00:00Z"
+ ],
+ "files": {
+  "temp29-mercator.json": {
+   "bytes": 378514,
+   "sha256": "7f4b5b5b1ba4895aa5645d11dafd16a26125f2b29aa05f395d6288b98ec09b75"
+  },
+  "temp29-mercator.v20270102T0000Z.json": {
+   "bytes": 377830
+  }
+ },
+ "tiles": {
+  "tiles-temp29-mercator": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

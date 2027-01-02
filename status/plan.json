@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T15:57:23Z",
+ "mode": "full",
+ "products": {
+  "sst-mercator": {
+   "tile_key": "sst-mercator20270102T000000Zh+48-24u20270102T032845Z"
+  },
+  "temp29-mercator": {
+   "tile_key": "temp29-mercator20270102T000000Zh+48-24u20270102T032845Z"
+  },
+  "ohc-mercator": {
+   "tile_key": "ohc-mercator20270102T000000Zh+48-24u20270102T032845Z"
+  },
+  "sss-mercator": {
+   "tile_key": "sss-mercator20270102T000000Zh+48-24u20270102T032644Z"
+  },
+  "ssh-mercator": {
+   "tile_key": "ssh-mercator20270102T000000Zd+0+1h+48-24u20270102T032650Z"
+  },
+  "sic-mercator": {
+   "tile_key": "sic-mercator20270102T000000Zh+48-24u20270102T032650Z"
+  },
+  "sit-mercator": {
+   "tile_key": "sit-mercator20270102T000000Zh+48-24u20270102T032650Z"
+  },
+  "icevel-mercator": {
+   "tile_key": "icevel-mercator20270102T000000Zh+48-24u20270102T032650Z"
+  },
+  "bottomt-mercator": {
+   "tile_key": "bottomt-mercator20270102T000000Zh+48-24u20270102T032650Z"
+  },
+  "bottoms-mercator": {
+   "tile_key": "bottoms-mercator20270102T000000Zh+48-24u20270102T032650Z"
+  },
+  "bottomdepth-mercator": {
+   "tile_key": "bottomdepth-mercator20270102T000000Z"
+  },
+  "seafloor-mercator": {
+   "tile_key": "seafloor-mercator20261011T000000Z"
+  },
+  "mld-mercator": {
+   "tile_key": "mld-mercator20270102T000000Zh+48-24u20270102T032650Z"
+  },
+  "pbo-mercator": {
+   "tile_key": "pbo-mercator20270102T000000Zh+48-24u20270102T032650Z"
+  },
+  "ssta-mercator": {
+   "tile_key": "ssta-mercator20270102T000000Zh+48-24u20270102T034812Z"
+  },
+  "temp-mercator": {
+   "tile_key": "temp-mercator20270102T000000Zd+0+1h+48-24u20270102T032845Z"
+  },
+  "sal-mercator": {
+   "tile_key": "sal-mercator20270102T000000Zd+0+1h+48-24u20270102T032644Z"
+  },
+  "w-mercator": {
+   "tile_key": "w-mercator20270102T000000Zh+48-24u20270102T031515Z"
+  }
+ }
+}

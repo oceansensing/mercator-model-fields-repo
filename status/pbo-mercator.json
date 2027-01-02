@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "pbo-mercator",
+ "title": "Mercator Ocean sea water pressure at the sea floor",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T16:05:02Z",
+ "began": "2027-01-02T16:00:58Z",
+ "updated": "2027-01-02T04:50:20Z",
+ "hour": "2027-01-02T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2027-01-02T00:00:00Z"
+ ],
+ "files": {
+  "pbo-mercator.json": {
+   "bytes": 422271,
+   "sha256": "ee4dffca4e171d9e7b4c14ff58851d27b8cd535f2d09abbb51f13fc2f64c4df3"
+  },
+  "pbo-mercator.v20270102T0000Z.json": {
+   "bytes": 421602
+  }
+ },
+ "tiles": {
+  "tiles-pbo-mercator": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

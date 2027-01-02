@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "sst-mercator",
+ "title": "Mercator Ocean sea surface temperature",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T16:05:02Z",
+ "began": "2027-01-02T16:00:58Z",
+ "updated": "2027-01-02T04:50:20Z",
+ "hour": "2027-01-02T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2027-01-02T00:00:00Z"
+ ],
+ "files": {
+  "sst-mercator.json": {
+   "bytes": 379874,
+   "sha256": "510a1f7767c8618046cae3bd49392f4cf6da08d356bea771685d9345fd205b75"
+  },
+  "sst-mercator.v20270102T0000Z.json": {
+   "bytes": 379205
+  }
+ },
+ "tiles": {
+  "tiles-sst-mercator": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

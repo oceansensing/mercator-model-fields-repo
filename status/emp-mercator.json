@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "emp-mercator",
+ "title": "Mercator Ocean evaporation less precipitation, by bulk formulae on ECMWF IFS",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T16:05:02Z",
+ "began": "2027-01-02T16:02:57Z",
+ "updated": "2027-01-02T10:11:54Z",
+ "hour": "2027-01-02T00:00:00Z",
+ "modelRun": "2027-01-02T00:00:00Z",
+ "source": "ECMWF IFS open data and Mercator Ocean / Copernicus Marine: Large & Yeager (2004, 2009) bulk formulae",
+ "hours": [
+  "2027-01-02T00:00:00Z"
+ ],
+ "files": {
+  "emp-mercator.json": {
+   "bytes": 5384231,
+   "sha256": "569dc08d2566809c69c4c420c9c1f3ac71c418b1f4537c9ffbcc55a2dd83a0a3"
+  },
+  "emp-mercator.v20270102T0000Z.json": {
+   "bytes": 5383496
+  }
+ }
+}

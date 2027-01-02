@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "ssh-mercator",
+ "title": "Mercator Ocean sea surface height",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T16:05:02Z",
+ "began": "2027-01-02T16:00:58Z",
+ "updated": "2027-01-02T04:50:20Z",
+ "hour": "2027-01-02T00:00:00Z",
+ "modelRun": null,
+ "source": "Mercator Ocean / Copernicus Marine",
+ "hours": [
+  "2027-01-02T00:00:00Z"
+ ],
+ "files": {
+  "ssh-mercator.json": {
+   "bytes": 366806,
+   "sha256": "039e9f7e59af04360326028d7e02b57573ee5d93420cf6f9b78389daaa42489c"
+  },
+  "ssh-mercator.v20270102T0000Z.json": {
+   "bytes": 366126
+  }
+ },
+ "tiles": {
+  "tiles-ssh-mercator": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

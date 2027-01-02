@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "qnet-mercator",
+ "title": "Mercator Ocean surface net heat flux, by bulk formulae on ECMWF IFS",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T16:05:02Z",
+ "began": "2027-01-02T16:02:57Z",
+ "updated": "2027-01-02T10:11:54Z",
+ "hour": "2027-01-02T00:00:00Z",
+ "modelRun": "2027-01-02T00:00:00Z",
+ "source": "ECMWF IFS open data and Mercator Ocean / Copernicus Marine: Large & Yeager (2004, 2009) bulk formulae",
+ "hours": [
+  "2027-01-02T00:00:00Z"
+ ],
+ "files": {
+  "qnet-mercator.json": {
+   "bytes": 5849329,
+   "sha256": "f73c09f92429dd2f2fa1f2d99a6ca7192528d700c41366ce6f64d9cc10cb7fe7"
+  },
+  "qnet-mercator.v20270102T0000Z.json": {
+   "bytes": 5848590
+  }
+ }
+}
